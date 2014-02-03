@@ -1,5 +1,3 @@
-# Tips
-
 ## Reload fixtures
 
 ```js
