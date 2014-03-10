@@ -1,1 +1,2 @@
-Welcome to the LMIS-Chrome wiki!
+* [UI Conventions](UI-Conventions)
+* [Contributing](/eHealthAfrica/LMIS-Chrome/blob/develop/CONTRIBUTING.md)
