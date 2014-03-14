@@ -1,6 +1,6 @@
 Adhere to [mgechev/angularjs-style-guide][] unless otherwise specifed.
 
-* All strings should be translated in `[en.json][]` (see [angular-translate][])
+* All strings should be translated in [en.json][] (see [angular-translate][])
 * Set up your editor to use the provided settings:
     * [.jshintrc][]
     * [.editorconfig][]
