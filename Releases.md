@@ -1,5 +1,5 @@
 This project follows the scrum methodology, with a one week sprint cycle. At the
-end of each sprint (Fridays), we'll tag a new release, which follows the
+end of each sprint (Fridays), we'll tag a new release following the
 [Semantic Versioning][semver] format. Therefore, at the end of the week:
 
 1. Create a `git tag` with the current version:
