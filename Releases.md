@@ -5,19 +5,19 @@ end of each sprint (Fridays), we'll tag a new release, which follow the
 1. Create a `git tag` with the current version
     * The canonical method to retreive the current version is:
 
-          ```bash
-          node -e "var v = require('./package.json').version; console.log(v);"
-          ```
+        ```bash
+        node -e "var v = require('./package.json').version; console.log(v);"
+        ```
     * Run
 
-          ```bash
-          git tag --message "Demo `date +%Y-%m-%d`" v[version]
-          ```
+        ```bash
+        git tag --message "Demo `date +%Y-%m-%d`" v[version]
+        ```
 2. Merge `develop` into `master`
 3. Increment minor in preperation for the next sprint:
 
-      ```bash
-      ./scripts/version.js minor
-      ```
+    ```bash
+    ./scripts/version.js minor
+    ```
 
 [semver]: http://semver.org
