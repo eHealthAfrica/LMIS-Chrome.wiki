@@ -1,6 +1,17 @@
 This project follows the scrum methodology, with a one week sprint cycle. At the
-end of each sprint (Fridays), we'll tag a new release following the
-[Semantic Versioning][semver] format. Therefore, at the end of the week:
+end of each sprint (Fridays), the scrum leader will tag a new release following
+the [Semantic Versioning][semver] format.
+
+To give the [team][] a chance to review code submissions, please aim to file
+pull requests by midday on Thursdays, West African Time (GMT+1). Submissions
+filed after may not be included until the next sprint.
+
+[semver]: http://semver.org
+[team]: https://github.com/orgs/eHealthAfrica/teams/lmis
+
+## Tagging
+
+> Notes for the scrum leader
 
 1. Create a `git tag` with the current version:
 
@@ -15,5 +26,3 @@ end of each sprint (Fridays), we'll tag a new release following the
     ```bash
     ./scripts/version.js minor
     ```
-
-[semver]: http://semver.org
