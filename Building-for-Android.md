@@ -1,0 +1,1 @@
+Build LoMIS for android using the [chrome apps for mobile toolchain](https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/docs/Installation.md) 
