@@ -12,4 +12,4 @@ Step 2: update PROJECT_FOLDER/config.xml to add the plugin to your project. if r
 
 Step 3: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml
 
-Step 4: run your app.
+Step 4: run your app via `cca run android`.
