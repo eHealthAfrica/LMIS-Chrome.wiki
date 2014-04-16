@@ -7,7 +7,7 @@ Step 1. While in the CCA project root directory.
    
 
 Step 2: update PROJECT_FOLDER/config.xml to add the plugin to your project. if required
-   <preference name="Notification" value="org.apache.cordova.Notification" /> 
+   `<preference name="Notification" value="org.apache.cordova.Notification" />`
    the code config above is required for notifications i.e dialogs and vibration.
 
 Step 3: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml
