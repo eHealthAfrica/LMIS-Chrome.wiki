@@ -5,14 +5,14 @@ Once that's set up you need to install plugins:
 Step 1. While in the CCA project root directory. 
     run `cca plugin add plugin-name` plugin-name can be any of Cordova or Phonegap plugin examples: 
 
-    `cca plugin add org.apache.cordova.core.vibration`
-    `cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-dialogs.git`
-    `cca plugin add https://github.com/vliesaputra/DeviceInformationPlugin`
+    cca plugin add org.apache.cordova.core.vibration
+    cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-dialogs.git
+    cca plugin add https://github.com/vliesaputra/DeviceInformationPlugin
    
 
-Step 2: update PROJECT_FOLDER/config.xml to add the plugin to your project. if required
+Step 2: update PROJECT_FOLDER/config.xml add
    
-    `<preference name="Notification" value="org.apache.cordova.Notification"/>`
+    <preference name="Notification" value="org.apache.cordova.Notification"/>
 
    the code config above is required for notifications i.e dialogs and vibration.
 
