@@ -21,8 +21,14 @@ filed after may not be included until the next sprint.
     ```
 
 2. Merge `develop` into `master`
-3. Increment minor in preperation for the next sprint:
+3. Increment minor in preparation for the next sprint:
 
-    ```bash
-    ./scripts/version.js minor
-    ```
+```bash
+grunt bump[:[patch|minor|major|build|git]]
+```
+[Usage][]
+
+Note, this will also automatically push to `origin`.
+
+[1]: https://github.com/eHealthAfrica/LMIS-Chrome/wiki/Releases#tagging
+[usage]: https://github.com/vojtajina/grunt-bump#usage-examples
