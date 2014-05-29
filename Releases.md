@@ -24,7 +24,7 @@ filed after may not be included until the next sprint.
 3. Increment minor in preparation for the next sprint:
 
 ```bash
-grunt bump[:[patch|minor|major|build|git]]
+grunt release[:[patch|minor|major|build|git]]
 ```
 [Usage][]
 
