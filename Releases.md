@@ -6,8 +6,11 @@ To give the [team][] a chance to review code submissions, please aim to file
 pull requests by midday on Thursdays, West African Time (GMT+1). Submissions
 filed after may not be included until the next sprint.
 
+Release and snapshot builds can be found in the [eha-lomis S3 bucket][s3].
+
 [semver]: http://semver.org
 [team]: https://github.com/orgs/eHealthAfrica/teams/lmis
+[s3]: https://shrub.appspot.com/eha-lomis/
 
 ## Tagging
 
