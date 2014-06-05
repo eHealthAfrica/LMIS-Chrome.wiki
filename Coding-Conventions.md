@@ -1,6 +1,7 @@
 Adhere to [mgechev/angularjs-style-guide][] unless otherwise specifed.
 
-* All strings should be translated in [en.json][] (see [angular-translate][])
+* All UI strings should be added to the `_locales` descriptors (e.g.
+  [_locales/en/messages.json][en]) and retrieved using the `i18n` service
 * Set up your editor to use the provided settings:
     * [.jshintrc][]
     * [.editorconfig][]
@@ -9,7 +10,7 @@ Adhere to [mgechev/angularjs-style-guide][] unless otherwise specifed.
 * Use short but descriptive variable names, e.g. `user` not `u`
 
 [mgechev/angularjs-style-guide]: https://github.com/mgechev/angularjs-style-guide
-[en.json]: /eHealthAfrica/LMIS-Chrome/blob/develop/app/locales/en.json
+[en.json]: /eHealthAfrica/LMIS-Chrome/blob/develop/app/_locales/en/messages.json
 [angular-translate]: http://angular-translate.github.io
 [.jshintrc]: /eHealthAfrica/LMIS-Chrome/blob/develop/.jshintrc
 [.editorconfig]: /eHealthAfrica/LMIS-Chrome/blob/develop/.editorconfig
