@@ -9,6 +9,7 @@ Step 1. While in the CCA project root directory.
     cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-dialogs.git
     cca plugin add https://github.com/vliesaputra/DeviceInformationPlugin
     cca plugin add https://github.com/aharris88/phonegap-sms-plugin.git
+    cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git
    
 
 Step 2: update PROJECT_FOLDER/config.xml add
