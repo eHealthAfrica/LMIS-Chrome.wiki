@@ -76,4 +76,27 @@ service.promise()
   });
 ```
 
+* Always make sure a rejection handler exists somewhere in the chain, i.e. if
+  your function cares about unexpected errors, add a `.catch`, otherwise, throw
+  them up the stack by making sure a promise is returned, e.g.:
+
+```js
+a.promise()
+  .then(function() {
+    return b();
+  })
+  .catch(function(err) {
+    // Handle unexpected errors in `b`
+    console.error(err);
+  });
+
+function b() {
+  return c.promise()
+    .then(function() {
+      // Return promise to throw any unexpected errors
+      return d.promise();
+    });
+};
+```
+
 [kriskowal/q#propagation]: https://github.com/kriskowal/q#propagation
