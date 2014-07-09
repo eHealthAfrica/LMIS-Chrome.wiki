@@ -99,4 +99,27 @@ function b() {
 };
 ```
 
+* Consider using named functions instead of anonymous inner functions in
+  promises handlers, baring in mind a promise will *always* return a *single*
+  value/promise, that will be passed as an argument to your handler, e.g.:
+
+```js
+function processResult(result) {
+  return result.processed = true;
+};
+
+function logResult(result) {
+  console.log(result);
+};
+
+function handleError(err) {
+  console.error(err);
+};
+
+a.promise()
+  .then(processResult)
+  .then(logResult)
+  .catch(handleError);
+```
+
 [kriskowal/q#propagation]: https://github.com/kriskowal/q#propagation
