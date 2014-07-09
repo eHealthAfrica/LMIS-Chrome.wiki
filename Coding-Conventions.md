@@ -8,6 +8,28 @@
     * [.jsbeautifyrc][]
 * Prefer `for` over `forEach`
 * Use short but descriptive variable names, e.g. `user` not `u`
+* Start and continue chains on a new line on the same column, e.g.:
+
+```js
+service.promise()
+  .then(function() {
+    console.log('Here');
+  })
+  .catch(function() {
+    console.log('Failed');
+  });
+```
+
+… not:
+
+```js
+service.promise()
+  .then(function() {
+    console.log('Here');
+  }).catch(function() {
+    console.log('Failed');
+  });
+```
 
 [en]: /eHealthAfrica/LMIS-Chrome/blob/develop/app/_locales/en/messages.json
 [angular-translate]: http://angular-translate.github.io
