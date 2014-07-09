@@ -45,3 +45,35 @@ Refer to [mgechev/angularjs-style-guide][] to begin with, then:
   return a primitive or a function
 
 [mgechev/angularjs-style-guide]: https://github.com/mgechev/angularjs-style-guide
+
+### Promises
+
+* Always `return` when in chained promises, otherwise, errors are swallowed, see
+  [kriskowal/q#propagation][], e.g.:
+
+```js
+service.promise()
+  .then(function() {
+    return anotherService.promise();
+  })
+  .catch(function(err) {
+    console.log(err);
+  });
+```
+
+… not:
+
+```js
+service.promise()
+  .then(function() {
+    anotherService.promise();
+  })
+  .catch(function(err) {
+    // Will never be called if `anotherService#promise` fails as JS implicitly
+    // adds a `return undefined` (a value), which will be fulfilled (rather
+    // than rejected)
+    console.log(err);
+  });
+```
+
+[kriskowal/q#propagation]: https://github.com/kriskowal/q#propagation
