@@ -42,7 +42,7 @@ service.promise()
 Refer to [mgechev/angularjs-style-guide][] to begin with, then:
 
 * Use `angular.service` over `angular.factory` *unless* the service needs to
-  return a primitive or a function
+  return a primitive or a function ([full discussion](https://sprint.ly/product/16745/#!/item/673))
 
 [mgechev/angularjs-style-guide]: https://github.com/mgechev/angularjs-style-guide
 
