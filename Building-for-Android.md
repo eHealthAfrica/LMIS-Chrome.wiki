@@ -12,14 +12,11 @@ Step 1. While in the CCA project root directory.
     cca plugin add https://github.com/katzer/cordova-plugin-local-notifications.git
     cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-camera.git
     cca plugin add https://github.com/phonegap-build/BarcodeScanner.git
+    cca plugin add plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git
+    
+    Note(exclude plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git if you are using cca v0.3.0 and above)
 
 
-Step 2: update PROJECT_FOLDER/config.xml add
+Step 3: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml permissions.
 
-    <preference name="Notification" value="org.apache.cordova.Notification"/>
-
-   the code config above is required for notifications i.e dialogs and vibration.
-
-Step 3: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml
-
-Step 4: run your app via `cca run android`.
+Step 4: see https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/docs/Publish.md#publish-to-the-play-store for publishing guide.
