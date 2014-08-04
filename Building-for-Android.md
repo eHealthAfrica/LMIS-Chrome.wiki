@@ -17,6 +17,6 @@ Step 1. While in the CCA project root directory.
     Note(exclude plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git if you are using cca v0.3.0 and above)
 
 
-Step 3: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml permissions.
+Step 2: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml permissions.
 
-Step 4: see https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/docs/Publish.md#publish-to-the-play-store for publishing guide.
+Step 3: see https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/docs/Publish.md#publish-to-the-play-store for publishing guide.
