@@ -13,6 +13,7 @@ Step 1. While in the CCA project root directory.
     cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-camera.git
     cca plugin add https://github.com/phonegap-build/BarcodeScanner.git
     cca plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git
+    cca plugin add https://github.com/whiteoctober/cordova-plugin-app-version.git
     
     Note(exclude plugin add https://git-wip-us.apache.org/repos/asf/cordova-plugin-geolocation.git if you are using cca v0.3.0 and above)
 
