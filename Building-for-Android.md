@@ -19,4 +19,6 @@ Step 1. While in the CCA project root directory.
 
 Step 2: run `cca prepare` to update res/xml/config.xml and AndroidManifest.xml permissions.
 
-Step 3: see https://github.com/MobileChromeApps/mobile-chrome-apps/blob/master/docs/Publish.md#publish-to-the-play-store for publishing guide.
+Step 3: see [Publish to the Play Store][1]
+
+[1]: https://github.com/MobileChromeApps/mobile-chrome-apps/blob/1150bf12a24f44104ee570e61b64746a052bd799/docs/Publish.md#publish-to-the-play-store
